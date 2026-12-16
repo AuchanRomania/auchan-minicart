@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+### Added
+
+- A cart that holds the same product with a deposit (SGR) on more than one line is brought back to one line per product: the first line gets the quantity of all of them and the other lines are removed, in one update of the cart.
+
 ## [0.1.3] - 2026-12-07
 
 ### Fixed
