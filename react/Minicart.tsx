@@ -17,6 +17,7 @@ import MinicartIconButton, {
   CSS_HANDLES as MinicartIconButtonCssHandles,
 } from './components/MinicartIconButton'
 import useCartIdPixel from './modules/useCartIdPixel'
+import useJoinSameProductLines from './modules/useJoinSameProductLines'
 import { MinicartCssHandlesProvider } from './components/CssHandlesContext'
 import { MinicartContextProvider, useMinicartState } from './MinicartContext'
 import useViewCartPixel from './modules/useViewCartPixel'
@@ -152,12 +153,19 @@ const CartIdPixel = () => {
   return null
 }
 
+const SameProductLines = () => {
+  useJoinSameProductLines()
+
+  return null
+}
+
 const EnhancedMinicart = (props: MinicartProps) => (
   <MinicartContextProvider
     variation={props.variation}
     openOnHover={props.openOnHover}
   >
     <CartIdPixel />
+    <SameProductLines />
     <Minicart {...props} />
   </MinicartContextProvider>
 )
